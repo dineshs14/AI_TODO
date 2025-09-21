@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+chromadb
+scikit-learn
+requests
+SpeechRecognition
+pyaudio
+streamlit-audio-recorder
+langdetect
+pandas
+openpyxl
